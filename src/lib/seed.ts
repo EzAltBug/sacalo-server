@@ -30,9 +30,9 @@ export async function seedIfEmpty() {
   console.log('[seed] Songs table is empty, seeding from hardcoded catalogs...')
   const all = [
     ...fromArgentina(RAW),
-    ...fromSimple(RAW_REGGAETON, 'reggaeton'),
+    ...fromSimple(RAW_REGGAETON, 'urbano'),
     ...fromSimple(RAW_ROCK80S, 'rock80s'),
-    ...fromSimple(RAW_TRAP, 'trap'),
+    ...fromSimple(RAW_TRAP, 'urbano'),
     ...fromSimple(RAW_HITS, 'hits'),
   ]
 

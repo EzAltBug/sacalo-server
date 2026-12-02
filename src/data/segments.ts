@@ -1,4 +1,4 @@
-export type SegmentId = 'argentina' | 'reggaeton' | 'rock80s' | 'trap' | 'hits'
+export type SegmentId = 'argentina' | 'urbano' | 'rock80s' | 'hits'
 export type SegmentFilter = SegmentId | 'todas'
 
 export interface Segment {
@@ -9,9 +9,8 @@ export interface Segment {
 
 export const SEGMENTS: Segment[] = [
   { id: 'argentina', name: 'Argentina', color: '#75aadb' },
-  { id: 'reggaeton', name: 'Reggaeton viejo', color: '#f59e0b' },
+  { id: 'urbano', name: 'Urbano', color: '#a855f7' },
   { id: 'rock80s', name: 'Rock 80s', color: '#e11d48' },
-  { id: 'trap', name: 'Trap', color: '#8b5cf6' },
   { id: 'hits', name: 'Greatest Hits', color: '#10b981' },
 ]
 

@@ -28,9 +28,9 @@ function buildFromHardcoded(): Song[] {
 
   const ALL = [
     ...fromArgentina(RAW),
-    ...fromSimple(RAW_REGGAETON, 'reggaeton'),
+    ...fromSimple(RAW_REGGAETON, 'urbano'),
     ...fromSimple(RAW_ROCK80S, 'rock80s'),
-    ...fromSimple(RAW_TRAP, 'trap'),
+    ...fromSimple(RAW_TRAP, 'urbano'),
     ...fromSimple(RAW_HITS, 'hits'),
   ]
 
