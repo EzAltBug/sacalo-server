@@ -10,7 +10,7 @@ export interface Segment {
 export const SEGMENTS: Segment[] = [
   { id: 'argentina', name: 'Argentina', color: '#75aadb' },
   { id: 'urbano', name: 'Urbano', color: '#a855f7' },
-  { id: 'rock80s', name: 'Rock 80s', color: '#e11d48' },
+  { id: 'rock80s', name: 'Retro', color: '#e11d48' },
   { id: 'hits', name: 'Greatest Hits', color: '#10b981' },
 ]
 
